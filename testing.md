@@ -24,13 +24,13 @@ it should probably either: Go directly to game or say "welcome, click continue t
 
 
 ## Start farming crops:
--Player wants for start farming
--player goes to main island
--player goes to the seed stand
--player buys seeds
--player goes back to farm
--player tills some soil
--player plants and waters seeds
--seeds grow into plants and player harvests them
--player sells crops
+- Player wants for start farming
+- player goes to main island
+- player goes to the seed stand
+- player buys seeds at seed stall
+- player goes back to farm
+- player tills some soil
+- player plants and waters seeds
+- seeds grow into plants and player harvests them
+- player goes to marketplace and sell seeds at produce stall
 NEEDS FIXED: no seed variants/ more seeds for the player to work towards 
