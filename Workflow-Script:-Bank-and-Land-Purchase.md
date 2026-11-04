@@ -3,6 +3,7 @@ Start: At home farm
 - Find and enter the bank
 - Go up to the bank teller and talk to him
   - Deposit any amount of money
+  - Refresh the page and go back to the bank to make sure money is still deposited in the bank
   - Then withdraw that money
 
 - Go over to talk to the mayor now
