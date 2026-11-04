@@ -1,0 +1,10 @@
+-Load into the game
+    - Create an account/log in etc.
+- Visit your house (white house on farm) 
+    - Set Farm Visibility to public for other people to join your farm
+    - Set Visitor Editing on/off if you want to collaborate or not (Trust your friends!)
+- Visit the train at the bottom right corner
+    - Press E to view the menu
+- Select the players farm you want to join you will be loaded into their farm
+    - Have fun collaborating!
+- All players are visible within the marketplace
