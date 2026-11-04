@@ -1,0 +1,6 @@
+- Gain enough money to purchase a sprinkler from the hardware store ($75)
+- Bring the sprinkler back to your farm
+    - Take the train back
+- Till land around a 2x2 square
+- Sprinklers will water a 2x2 tilled area indefinitely until they are picked up
+- Plant some seeds and watch the magic
