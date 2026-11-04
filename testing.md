@@ -33,4 +33,4 @@ it should probably either: Go directly to game or say "welcome, click continue t
 - player plants and waters seeds
 - seeds grow into plants and player harvests them
 - player goes to marketplace and sell seeds at produce stall
-NEEDS FIXED: no seed variants/ more seeds for the player to work towards 
+- NEEDS FIXED: no seed variants/ more seeds for the player to work towards 
