@@ -9,3 +9,4 @@ Start: At home farm
 - Go over to talk to the mayor now
 - With enough money, buy some land
 - Now take the train back to your farm and checkout your new land
+- Refresh the page to make sure that you still have the land and revisit the mayor to make sure he remembers you just bought land
