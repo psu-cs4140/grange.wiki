@@ -33,4 +33,4 @@ player tills some soil
 player plants and waters seeds
 seeds grow into plants and player harvests them
 player sells crops
-??? seed variants???
+NEEDS FIXED: no seed variants/ more seeds for the player to work towards 
