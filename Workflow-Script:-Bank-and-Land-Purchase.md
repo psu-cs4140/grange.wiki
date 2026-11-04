@@ -1,0 +1,10 @@
+Start: At home farm
+- Take the train to visit the marketplace
+- Find and enter the bank
+- Go up to the bank teller and talk to him
+  - Deposit any amount of money
+  - Then withdraw that money
+
+- Go over to talk to the mayor now
+- With enough money, buy some land
+- Now take the train back to your farm and checkout your new land
